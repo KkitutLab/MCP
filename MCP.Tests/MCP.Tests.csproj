@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>disable</Nullable>
+        <LangVersion>latest</LangVersion>
+        <IsPackable>false</IsPackable>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.0" />
+        <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+        <PackageReference Include="xunit" Version="2.9.2" />
+        <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2">
+            <PrivateAssets>all</PrivateAssets>
+            <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
+        </PackageReference>
+    </ItemGroup>
+
+    <ItemGroup>
+        <Compile Include="..\MCP\Config.cs" Link="Source\Config.cs" />
+        <Compile Include="..\MCP\FloorMath.cs" Link="Source\FloorMath.cs" />
+        <Compile Include="..\MCP\GameThread.cs" Link="Source\GameThread.cs" />
+        <Compile Include="..\MCP\Info.cs" Link="Source\Info.cs" />
+        <Compile Include="..\MCP\McpProtocol.cs" Link="Source\McpProtocol.cs" />
+        <Compile Include="..\MCP\ToolDefinitions.cs" Link="Source\ToolDefinitions.cs" />
+        <Compile Include="..\MCP\ToolResult.cs" Link="Source\ToolResult.cs" />
+    </ItemGroup>
+
+</Project>
